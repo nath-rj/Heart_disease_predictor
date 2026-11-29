@@ -124,6 +124,14 @@ http://localhost:8000/docs
 docker compose down
 ```
 
+## Live API
+
+The application is deployed on Render.
+
+**Live API URL:** https://heart-disease-predictor-h06h.onrender.com
+
+**API Documentation (Swagger):** https://heart-disease-predictor-h06h.onrender.com/docs
+
 ## Disclaimer
 
 This project is intended for educational purposes only and should not be used for actual medical diagnosis or treatment.
